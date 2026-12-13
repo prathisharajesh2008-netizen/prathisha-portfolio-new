@@ -50,7 +50,7 @@ app.innerHTML = `
       <div class="hero-visual">
         <div class="image-frame">
           <img
-            src="/images/prathi%20pic.jpeg"
+            src="/prathisha-portfolio-new/images/prathi%20pic.jpeg"
             alt="Prathisha Rajesh"
             class="profile-photo"
           >
@@ -90,7 +90,7 @@ app.innerHTML = `
 
         <div class="orbit-center">
           <img
-            src="/images/prathi%20pic.jpeg"
+            src="/prathisha-portfolio-new/images/prathi%20pic.jpeg"
             alt="Prathisha Rajesh"
           >
           <div class="center-caption">
@@ -197,7 +197,7 @@ app.innerHTML = `
         title="Click to talk to Mini Prathisha"
       >
         <img
-          src="/images/mini-me.png.jpeg"
+          src="/prathisha-portfolio-new/images/mini-me.png.jpeg"
           alt="Mini Prathisha"
         >
       </button>
